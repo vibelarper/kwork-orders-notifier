@@ -1,0 +1,45 @@
+{
+  "check_interval_seconds": 120,
+  "max_description_length": 280,
+  "profiles": [
+    {
+      "name": "🤖 Telegram-бот",
+      "categories": [41],
+      "keywords": [
+        "telegram", "телеграм", "тг", "tg", "бот", "bot",
+        "aiogram", "telebot", "pyrogram", "mini app", "мини-апп",
+        "python", "питон", "парсер", "парсинг"
+      ],
+      "exclude_keywords": ["whatsapp", "viber", "vk ", "вконтакте", "авитолог"]
+    },
+    {
+      "name": "🎮 Игра (Unity / C#)",
+      "categories": [40],
+      "keywords": [
+        "unity", "юнити", "c#", "си шарп", "игр", "2d", "3d",
+        "webgl", "прототип", "геймдев", "gamedev", "мобильн"
+      ],
+      "exclude_keywords": ["unreal", "ue5", "roblox", "роблокс", "minecraft", "майнкрафт", "godot"]
+    },
+    {
+      "name": "🌐 Сайт / лендинг",
+      "categories": [37, 38, 79],
+      "keywords": [
+        "сайт", "лендинг", "landing", "верстк", "вёрстк",
+        "html", "css", "javascript", "js", "react",
+        "адаптив", "доработ", "магазин", "каталог", "визитк", "figma", "фигм"
+      ],
+      "exclude_keywords": ["1с", "битрикс", "bitrix", "opencart", "joomla", "drupal", "modx", "tilda", "тильд", "wordpress", "вордпресс"]
+    }
+  ],
+  "notifications": {
+    "console": true,
+    "windows_toast": true,
+    "sound": true,
+    "telegram": {
+      "enabled": false,
+      "bot_token": "",
+      "chat_id": ""
+    }
+  }
+}

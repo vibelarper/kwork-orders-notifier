@@ -1,0 +1,5 @@
+# Local secrets & caches (never commit!)
+.env
+bot_state.json
+__pycache__/
+*.pyc
