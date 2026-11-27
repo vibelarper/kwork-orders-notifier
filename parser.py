@@ -187,6 +187,9 @@ def send_telegram(tg_cfg: dict, text: str, link: str | None = None) -> None:
     try:
         with urllib.request.urlopen(req, timeout=15):
             pass
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", errors="ignore")
+        print(f"[Telegram ошибка] {e} | {body}")
     except Exception as e:
         print(f"[Telegram ошибка] {e}")
 
